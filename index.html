@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>短編タイムライン</title>
+<meta name="description" content="青空文庫の短編を、100文字以内のポストが連なるタイムライン形式で読めるサイト。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <button id="backBtn" class="icon-btn hidden" aria-label="戻る">←</button>
+  <div id="topTitle">短編タイムライン</div>
+  <div class="top-actions">
+    <button id="fontBtn" class="icon-btn" aria-label="文字サイズ切り替え">あ</button>
+    <button id="themeBtn" class="icon-btn" aria-label="ライト／ダーク切り替え">◐</button>
+  </div>
+</header>
+<div id="progressWrap" class="hidden"><div id="progressBar"></div></div>
+<main id="app"></main>
+<footer id="siteFooter">
+  <p>本文は<a href="https://www.aozora.gr.jp/" target="_blank" rel="noopener">青空文庫</a>のテキストをもとに、100文字以内のポストに分割して掲載しています。各作品の底本・入力・校正の情報は作品ページに記載しています。</p>
+  <p>表紙イラストは生成AIによるものです。</p>
+  <p>本サイトはX（旧Twitter）とは関係のない、非公式の読書サイトです。</p>
+</footer>
+<nav id="bottomNav">
+  <a href="#/" data-nav="home"><span class="nav-icon">⌂</span>ホーム</a>
+  <a href="#/bookmarks" data-nav="bookmarks"><span class="nav-icon">🔖</span>しおり</a>
+  <a href="#/me" data-nav="me"><span class="nav-icon">◯</span>自分</a>
+</nav>
+<script src="data/works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
